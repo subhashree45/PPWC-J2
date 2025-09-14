@@ -1,0 +1,41 @@
+#include <stdio.h>
+#include <stdbool.h>  // for bool type
+
+int main() {
+    // Integer types
+    int a = 10;
+    short b = 32000;
+    long c = 100000;
+ 
+
+    // Floating point types
+    float f = 3.14;
+    double g = 3.14159265;
+   
+
+    // Character type
+    char ch = 'A';
+
+    // Boolean type
+    bool flag = true;
+
+    // Print values
+    printf("Integer types:\n");
+    printf("int: %d\n", a);
+    printf("short: %d\n", b);
+    printf("long: %ld\n", c);
+
+
+    printf("Floating types:\n");
+    printf("float: %.2f\n", f);
+    printf("double: %.8lf\n", g);
+    
+
+    printf("Character:\n");
+    printf("char: %c\n\n", ch);
+
+    printf("Boolean:\n");
+    printf("bool: %d (1 = true, 0 = false)\n", flag);
+
+    return 0;
+}
